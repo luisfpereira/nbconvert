@@ -86,6 +86,7 @@ class Exporter(LoggingConfigurable):
 
     default_preprocessors: List[t.Any] = List(
         [
+            "polpo.nbconvert.GifToPngMimeShim",
             "nbconvert.preprocessors.TagRemovePreprocessor",
             "nbconvert.preprocessors.RegexRemovePreprocessor",
             "nbconvert.preprocessors.ClearOutputPreprocessor",
